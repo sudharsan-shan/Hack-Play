@@ -1,0 +1,132 @@
+{
+    "users": {
+        "47c28f46-dd4b-45d7-8a0c-c11942a8aeb1": {
+            "id": "47c28f46-dd4b-45d7-8a0c-c11942a8aeb1",
+            "email": "arun@gail.com",
+            "password": "arun123"
+        },
+        "2bcb9380-f05c-42be-bc8b-803ff74554fb": {
+            "id": "2bcb9380-f05c-42be-bc8b-803ff74554fb",
+            "email": "arun123@gmail.com",
+            "password": "arun123"
+        },
+        "ac665483-499c-4fb2-a3be-be1875e8ffce": {
+            "id": "ac665483-499c-4fb2-a3be-be1875e8ffce",
+            "email": "arun1234@gmail.com",
+            "password": "arun123"
+        },
+        "e8260942-8bf9-44f0-931a-583aa6934ddf": {
+            "id": "e8260942-8bf9-44f0-931a-583aa6934ddf",
+            "email": "arun12345@gmail.com",
+            "password": "arun123"
+        },
+        "e5eb3a62-cd62-4cdd-8162-413e7809b1d7": {
+            "id": "e5eb3a62-cd62-4cdd-8162-413e7809b1d7",
+            "email": "arun123456@gmail.com",
+            "password": "arun123"
+        },
+        "5e100c54-f3d3-4b3f-898b-57af22d4ffd9": {
+            "id": "5e100c54-f3d3-4b3f-898b-57af22d4ffd9",
+            "email": "sooo@gmail.com",
+            "password": "sooman123"
+        },
+        "ea0bcac0-729f-4571-bfc6-5df99df146c3": {
+            "id": "ea0bcac0-729f-4571-bfc6-5df99df146c3",
+            "email": "hooman@gmail.com",
+            "password": "hooman123"
+        },
+        "2b0d5ec4-9d0d-432d-8023-355ede016488": {
+            "id": "2b0d5ec4-9d0d-432d-8023-355ede016488",
+            "email": "rambo@gmail.com",
+            "password": "rambo123"
+        },
+        "1cfd2e5b-f1da-4ef6-8439-79c82b6cf40f": {
+            "id": "1cfd2e5b-f1da-4ef6-8439-79c82b6cf40f",
+            "email": "spark123@gmail.com",
+            "password": "spark123"
+        }
+    },
+    "profiles": {
+        "47c28f46-dd4b-45d7-8a0c-c11942a8aeb1": {
+            "id": "47c28f46-dd4b-45d7-8a0c-c11942a8aeb1",
+            "email": "arun@gail.com",
+            "username": "arun",
+            "character": "explorer",
+            "xp": 381,
+            "level": 4,
+            "streak": 1
+        },
+        "2bcb9380-f05c-42be-bc8b-803ff74554fb": {
+            "id": "2bcb9380-f05c-42be-bc8b-803ff74554fb",
+            "email": "arun123@gmail.com",
+            "username": "arun",
+            "character": "explorer",
+            "xp": 395,
+            "level": 4,
+            "streak": 1
+        },
+        "ac665483-499c-4fb2-a3be-be1875e8ffce": {
+            "id": "ac665483-499c-4fb2-a3be-be1875e8ffce",
+            "email": "arun1234@gmail.com",
+            "username": "arun1",
+            "character": "explorer",
+            "xp": 0,
+            "level": 1,
+            "streak": 1
+        },
+        "e8260942-8bf9-44f0-931a-583aa6934ddf": {
+            "id": "e8260942-8bf9-44f0-931a-583aa6934ddf",
+            "email": "arun12345@gmail.com",
+            "username": "arun12",
+            "character": "explorer",
+            "xp": 0,
+            "level": 1,
+            "streak": 1
+        },
+        "e5eb3a62-cd62-4cdd-8162-413e7809b1d7": {
+            "id": "e5eb3a62-cd62-4cdd-8162-413e7809b1d7",
+            "email": "arun123456@gmail.com",
+            "username": "asdaeg",
+            "character": "explorer",
+            "xp": 90,
+            "level": 1,
+            "streak": 1
+        },
+        "5e100c54-f3d3-4b3f-898b-57af22d4ffd9": {
+            "id": "5e100c54-f3d3-4b3f-898b-57af22d4ffd9",
+            "email": "sooo@gmail.com",
+            "username": "sooman",
+            "character": "dreamer",
+            "xp": 600,
+            "level": 7,
+            "streak": 1
+        },
+        "ea0bcac0-729f-4571-bfc6-5df99df146c3": {
+            "id": "ea0bcac0-729f-4571-bfc6-5df99df146c3",
+            "email": "hooman@gmail.com",
+            "username": "hooman",
+            "character": "realist",
+            "xp": 929,
+            "level": 10,
+            "streak": 1
+        },
+        "2b0d5ec4-9d0d-432d-8023-355ede016488": {
+            "id": "2b0d5ec4-9d0d-432d-8023-355ede016488",
+            "email": "rambo@gmail.com",
+            "username": "sn",
+            "character": "strategist",
+            "xp": 38,
+            "level": 1,
+            "streak": 1
+        },
+        "1cfd2e5b-f1da-4ef6-8439-79c82b6cf40f": {
+            "id": "1cfd2e5b-f1da-4ef6-8439-79c82b6cf40f",
+            "email": "spark123@gmail.com",
+            "username": "spark",
+            "character": "dreamer",
+            "xp": 688,
+            "level": 7,
+            "streak": 1
+        }
+    }
+}
